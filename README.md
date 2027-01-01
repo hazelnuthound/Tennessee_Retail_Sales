@@ -21,7 +21,7 @@ The script create_retail_sales_df.R  produces two output files - tn_revenue.csv 
 <ins>Variables</ins>
 1. county - The statewide total is stored as "Statewide"
 2. date - presented in yyyy-mm-dd format
-3. measure - contains the sales from the following groups:
+3. measure - contains the sales from the following groups:  
     a. total.  
     b. building_materials. 
     c. general_merchandise.  
