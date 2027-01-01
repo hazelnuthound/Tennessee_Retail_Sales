@@ -17,7 +17,7 @@ Retail sales for the following types of retail establishments are included in th
 Total retail sales are also reported.  Spreadsheets contain monthly data and year-to-date data.  Data is reported for all counties with a statewide total provided.
 
 ## Scripts, Outputs, & Variables
-The script create_retail_sales_df.R  produces two output files - tn_revenue.csv & tn_revenue_eoy_ytd.csv.  The former contains monthly data.  The last is comprised of end-of-year observations and the most recent year-to-date data. The output is structured as follows:
+The script create_retail_sales_df.R  produces two output files - tn_revenue.csv & tn_revenue_eoy_ytd.csv.  The former contains monthly data.  The last is comprised of end-of-year observations and the most recent year-to-date data. The output is structured as follows:     
 <ins>Variables</ins>
 1. county - The statewide total is stored as "Statewide"
 2. date - presented in yyyy-mm-dd format
