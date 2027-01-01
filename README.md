@@ -1,8 +1,8 @@
-# Tennessee_Retail_Sales_Data
+# Tennessee Retail Sales Data
 Creates long time-series panel data frames from Tennessee Department of Revenue retail sales data.
 
-## Background and Dat Sources
-The [Tennessee Department of Revenue]https://www.tn.gov/revenue.html) "TNDOR") provides [data on retail sales]https://www.tn.gov/revenue/tax-resources/tax-collections-information/retail-sales.html).  The data is distributed in Excel spreadsheets via quarterly releases.  Data are available from 1999 to the most recent quarterly release.  At the time this repository was created, the most recent data released covers 2Q2026.
+## Background and Data Sources
+The [Tennessee Department of Revenue](https://www.tn.gov/revenue.html) "TNDOR" provides [data on retail sales](https://www.tn.gov/revenue/tax-resources/tax-collections-information/retail-sales.html).  The data is distributed in Excel spreadsheets via quarterly releases.  Data are available from 1999 to the most recent quarterly release.  At the time this repository was created, the most recent data released covers 2Q2026.
 
 Retail sales for the following types of retail establishments are included in the TNDOR data: 
 1. Building Materials 
