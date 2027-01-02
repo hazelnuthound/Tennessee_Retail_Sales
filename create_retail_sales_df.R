@@ -40,6 +40,8 @@ most_recent_quarter <- file_dates %>%
   mutate(most_recent_quarter = str_extract(file, "Q\\d{1}")) %>%
   pull(most_recent_quarter)
 
+sheet <- c(month.name, "Table")
+
 Q1 <- setdiff(
   sheet,
   c(
@@ -80,8 +82,6 @@ Q3 <- setdiff(
 )
 
 Q4 <- character(0)
-
-sheet <- c(month.name, "Table")
 
 input <- file_dates %>%
   expand_grid(sheet) %>%
