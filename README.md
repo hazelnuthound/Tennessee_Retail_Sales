@@ -20,7 +20,7 @@ Total retail sales are also reported.  Spreadsheets contain monthly data and yea
 The script create_retail_sales_df.R  produces two output files - tn_revenue.csv & tn_revenue_eoy_ytd.csv.  The former contains monthly data.  The last is comprised of end-of-year observations and the most recent year-to-date data. The output is structured as follows:     
 <ins>Variables</ins>
 1. county - The statewide total is stored as "Statewide"
-2. date - presented in yyyy-mm-dd format
+2. date - presented in yyyy-mm-dd format in tn_revenue_eoy_ytd.csv and yyyy format in tn_revenue.csv.  
 3. measure - contains the sales from the following groups:  
     a. total.  
     b. building_materials. 
